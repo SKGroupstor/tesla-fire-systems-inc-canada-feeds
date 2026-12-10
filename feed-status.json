@@ -1,16 +1,15 @@
 {
   "store": "https://teslafiresystems.com",
-  "last_change": "2026-12-10T15:26:11.388Z",
+  "last_change": "2026-12-10T21:17:29.826Z",
   "last_weekly_refresh": "2026-12-07T20:43:46.162Z",
   "last_changed_files": [
-    "GMC-local-inventory-feed-inc.csv",
     "open ai/teslafiresystems_openai_feed.jsonl",
     "open ai/teslafiresystems_openai_feed.csv",
     "open ai/teslafiresystems_openai_feed.tsv",
     "open ai/teslafiresystems_openai_feed.txt"
   ],
-  "products_in_store": 315,
-  "openai_products": 313,
+  "products_in_store": 314,
+  "openai_products": 312,
   "known_product_ids": [
     "222",
     "229",
