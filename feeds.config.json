@@ -1,5 +1,6 @@
 {
   "store": "https://teslafiresystems.com",
+  "worker": "https://tesla-fire-inc-gmc-feed.skgroups.workers.dev",
   "country": "CA",
   "sellerName": "Tesla Fire Systems Inc",
   "fallbackBrand": "Tesla Fire Systems",
