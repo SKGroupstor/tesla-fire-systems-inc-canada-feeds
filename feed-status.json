@@ -1,7 +1,7 @@
 {
   "store": "https://teslafiresystems.com",
   "last_change": "2026-12-11T21:17:32.208Z",
-  "last_weekly_refresh": "2026-12-07T20:43:46.162Z",
+  "last_weekly_refresh": "2026-12-14T06:41:31.445Z",
   "last_changed_files": [
     "GMC-local-inventory-feed-inc.csv",
     "open ai/teslafiresystems_openai_feed.jsonl",
