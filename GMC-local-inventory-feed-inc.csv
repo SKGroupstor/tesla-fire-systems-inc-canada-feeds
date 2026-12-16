@@ -139,10 +139,10 @@ gla_400,1010,10,in_stock,buy,same_day,55.00 CAD,,RLSS-12120,Emergency Light Batt
 gla_407,1010,10,in_stock,buy,same_day,33.00 CAD,,RLSS-B6120,Emergency Light Battery 6V12AH,https://teslafiresystems.com/product/6v-12ah-emergency-light-battery/
 gla_405,1010,10,in_stock,buy,same_day,25.00 CAD,,RLSS-B650,Emergency Light Battery 6V5AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-4ah/
 gla_404,1010,10,in_stock,buy,same_day,29.00 CAD,,RLSS-B672,Emergency Light Battery 6V7AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-7-ah/
-gla_398,1010,10,in_stock,buy,next_day,178.02 CAD,128.04 CAD,STI-9641,Emergency Light Guard,https://teslafiresystems.com/product/emergency-light-guard/
+gla_398,1010,10,in_stock,buy,next_day,179.54 CAD,,STI-9641,"STI-9641 | 14.6 x 10.7 x 4 in | Emergency Light Damage Stopper Wire Cage, White Steel",https://teslafiresystems.com/product/emergency-light-guard/
 gla_394,1010,10,in_stock,buy,next_day,99.00 CAD,,EL-7012,Emergency Light Pack 36 Watt Output,https://teslafiresystems.com/product/emergency-light-pack-36-watt-output/
 gla_382,1010,10,in_stock,buy,next_day,158.00 CAD,,NV-6-36,Emergency Lighting Unit 36 Watt Output,https://teslafiresystems.com/product/emergency-lighting-unit-36-watt-output/
-gla_396,1010,10,in_stock,buy,next_day,41.00 CAD,,STI-9742,Exit Light Guard,https://teslafiresystems.com/product/exit-light-guard/
+gla_396,1010,10,in_stock,buy,next_day,172.85 CAD,,STI-9742,"STI-9742 | 15.6 x 16 x 3.3 in | Exit Sign Damage Stopper Wall Mount Guard, White Steel",https://teslafiresystems.com/product/exit-light-guard/
 gla_1072,1010,10,in_stock,buy,same_day,25.00 CAD,20.00 CAD,FB64PC-1072,Fiber Glass Fire Blanket (1m x 1m),https://teslafiresystems.com/product/glass-fiber-fire-blanket-2/
 gla_475,1010,10,in_stock,buy,same_day,15.00 CAD,,75000,Fire Alarm Circuit Breaker Lock Off,https://teslafiresystems.com/product/fire-alarm-circuit-breaker-lock-off/
 gla_1733,1010,10,in_stock,buy,same_day,45.00 CAD,,12V5AH-1733,Fire Alarm Control Panel Battery – 12V5AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v5ah/
@@ -213,7 +213,6 @@ gla_17249,1010,10,in_stock,buy,same_day,185.00 CAD,126.40 CAD,TSFW-15,Sprinkler 
 gla_16957,1010,10,in_stock,buy,same_day,545.00 CAD,,TFSPB-SS,Stainless Steel Fire Safety Plan Box,https://teslafiresystems.com/product/stainless-steel-fire-safety-plan-box/
 gla_18329,1010,10,in_stock,buy,same_day,545.00 CAD,,TFSPB-SS-1-ND,Stainless Steel Fire Safety Plan Box | No Decal,https://teslafiresystems.com/product/stainless-steel-fire-safety-plan-box-no-decal/
 gla_18331,1010,10,in_stock,buy,same_day,545.00 CAD,,TFSPB-SSWD-2,Stainless Steel Fire Safety Plan Box | Plain,https://teslafiresystems.com/product/stainless-steel-fire-safety-plan-box-plain/
-gla_22720,1010,10,in_stock,buy,next_day,300.00 CAD,120.00 CAD,(no SKU),Sti-9740 / Sti-9645 Emergency Light Steel Wire Cover Cages,https://teslafiresystems.com/product/sti-9740-sti-9645-emergency-light-steel-wire-cover-cages/
 gla_17268,1010,10,in_stock,buy,same_day,90.00 CAD,,HDVB-2-17268,Strike First 10lb Dry Chemical & 5lb CO2 Heavy Duty Vehicle Bracket – HDVB-2,https://teslafiresystems.com/product/strike-first-5lb-heavy-duty-vehicle-bracket-hdvb-2/
 gla_17275,1010,10,in_stock,buy,same_day,95.00 CAD,,HDVB-3-17275,Strike First 20lb Dry Chemical & 10lb-15lb CO2 Heavy Duty Vehicle Bracket – HDVB-3,https://teslafiresystems.com/product/strike-first-5lb-heavy-duty-vehicle-bracket-hdvb-3/
 gla_17277,1010,10,in_stock,buy,same_day,150.00 CAD,,HDVB-4-17277,Strike First 30lb Dry Chemical Heavy Duty Vehicle Bracket – HDVB-4,https://teslafiresystems.com/product/strike-first-30lb-dry-chemical-heavy-duty-vehicle-bracket-hdvb-4/
@@ -255,3 +254,7 @@ gla_24633,1010,10,in_stock,buy,next_day,150.00 CAD,,SMCO110LED-AC,BRK SMCO110LED
 gla_24948,1010,10,in_stock,buy,next_day,55.00 CAD,,FA-12V12AH,Fire Alarm Control Panel Battery – 12V12AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v12ah/
 gla_24947,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V7AH,Emergency Light Battery 12V7AH,https://teslafiresystems.com/product/emergency-light-battery-12v7ah/
 gla_24946,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V5AH,Emergency Light Battery 12V5AH,https://teslafiresystems.com/product/emergency-light-battery-12v5ah/
+gla_25245,1010,10,in_stock,buy,next_day,231.29 CAD,,STI-9645,"STI-9645 | 21.5 x 13.5 x 5.9 in | Emergency Light Damage Stopper Large Wire Cage, White Steel",https://teslafiresystems.com/product/sti-9645-emergency-light-damage-stopper-large-cage/
+gla_25244,1010,10,in_stock,buy,next_day,145.32 CAD,,STI-9741,"STI-9741 | 14.8 x 16 x 5.35 in | Exit Sign Damage Stopper Ceiling Mount Guard, White Steel",https://teslafiresystems.com/product/sti-9741-exit-sign-damage-stopper-ceiling-mount/
+gla_25243,1010,10,in_stock,buy,next_day,169.88 CAD,,STI-9740,"STI-9740 | 20.5 x 15.5 x 6 in | Exit Sign Damage Stopper Large Vandal Guard, White Steel",https://teslafiresystems.com/product/sti-9740-exit-sign-damage-stopper-large-guard/
+gla_25242,1010,10,in_stock,buy,next_day,130.98 CAD,,STI-9640,"STI-9640 | 13.75 x 10.5 x 2.75 in | Exit Sign Damage Stopper Vandal Guard, White Steel",https://teslafiresystems.com/product/sti-9640-exit-sign-damage-stopper-guard/
