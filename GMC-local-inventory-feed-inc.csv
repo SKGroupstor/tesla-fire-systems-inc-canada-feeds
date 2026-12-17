@@ -135,18 +135,18 @@ gla_22648,1010,10,in_stock,buy,next_day,85.00 CAD,80.26 CAD,(no SKU),Elrm-180-2r
 gla_17717,1010,10,in_stock,buy,next_day,6.00 CAD,,(no SKU),Emergency Exit – Unlocked by Fire Alarm | Vinyl Adhesive Safety Label,https://teslafiresystems.com/product/emergency-exit-unlocked-by-fire-alarm-vinyl-adhesive-safety-label/
 gla_18877,1010,10,in_stock,buy,next_day,650.80 CAD,520.50 CAD,(no SKU),Emergency Fire Blanket | For Fire Suppression & Burn Victim Protection,https://teslafiresystems.com/product/emergency-fire-blanket-for-fire-suppression-burn-victim-protection/
 gla_20243,1010,10,in_stock,buy,next_day,10.00 CAD,,(no SKU),Emergency Fire Door Alarm Will Sound If Opened Sign | Exit Door Warning Sign,https://teslafiresystems.com/product/emergency-fire-door-alarm-will-sound-if-opened-sign-exit-door-warning-sign/
-gla_400,1010,10,in_stock,buy,same_day,55.00 CAD,,RLSS-12120,Emergency Light Battery 12V12AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-12v-12ah/
-gla_407,1010,10,in_stock,buy,same_day,33.00 CAD,,RLSS-B6120,Emergency Light Battery 6V12AH,https://teslafiresystems.com/product/6v-12ah-emergency-light-battery/
-gla_405,1010,10,in_stock,buy,same_day,25.00 CAD,,RLSS-B650,Emergency Light Battery 6V5AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-4ah/
-gla_404,1010,10,in_stock,buy,same_day,29.00 CAD,,RLSS-B672,Emergency Light Battery 6V7AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-7-ah/
+gla_400,1010,10,in_stock,buy,same_day,55.00 CAD,,RLSS-12120,Maple Armor Emergency Light Battery 12V12AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-12v-12ah/
+gla_407,1010,10,in_stock,buy,same_day,33.00 CAD,,RLSS-B6120,Maple Armor Emergency Light Battery 6V12AH,https://teslafiresystems.com/product/6v-12ah-emergency-light-battery/
+gla_405,1010,10,in_stock,buy,same_day,25.00 CAD,,RLSS-B650,Maple Armor Emergency Light Battery 6V5AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-4ah/
+gla_404,1010,10,in_stock,buy,same_day,29.00 CAD,,RLSS-B672,RS Power Emergency Light Battery 6V7AH,https://teslafiresystems.com/product/emergency-light-replacement-battery-6v-7-ah/
 gla_398,1010,10,in_stock,buy,next_day,179.54 CAD,,STI-9641,"STI-9641 | 14.6 x 10.7 x 4 in | Emergency Light Damage Stopper Wire Cage, White Steel",https://teslafiresystems.com/product/emergency-light-guard/
 gla_394,1010,10,in_stock,buy,next_day,99.00 CAD,,EL-7012,Emergency Light Pack 36 Watt Output,https://teslafiresystems.com/product/emergency-light-pack-36-watt-output/
 gla_382,1010,10,in_stock,buy,next_day,158.00 CAD,,NV-6-36,Emergency Lighting Unit 36 Watt Output,https://teslafiresystems.com/product/emergency-lighting-unit-36-watt-output/
 gla_396,1010,10,in_stock,buy,next_day,172.85 CAD,,STI-9742,"STI-9742 | 15.6 x 16 x 3.3 in | Exit Sign Damage Stopper Wall Mount Guard, White Steel",https://teslafiresystems.com/product/exit-light-guard/
 gla_1072,1010,10,in_stock,buy,same_day,25.00 CAD,20.00 CAD,FB64PC-1072,Fiber Glass Fire Blanket (1m x 1m),https://teslafiresystems.com/product/glass-fiber-fire-blanket-2/
 gla_475,1010,10,in_stock,buy,same_day,15.00 CAD,,75000,Fire Alarm Circuit Breaker Lock Off,https://teslafiresystems.com/product/fire-alarm-circuit-breaker-lock-off/
-gla_1733,1010,10,in_stock,buy,same_day,45.00 CAD,,12V5AH-1733,Fire Alarm Control Panel Battery – 12V5AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v5ah/
-gla_1735,1010,10,in_stock,buy,same_day,45.00 CAD,,12V7AH-1735,Fire Alarm Control Panel Battery – 12V7AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v7ah/
+gla_1733,1010,10,in_stock,buy,same_day,45.00 CAD,,12V5AH-1733,Maple Armor Fire Alarm Control Panel Battery – 12V5AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v5ah/
+gla_1735,1010,10,in_stock,buy,same_day,45.00 CAD,,12V7AH-1735,Maple Armor Fire Alarm Control Panel Battery – 12V7AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v7ah/
 gla_430,1010,10,in_stock,buy,same_day,136.89 CAD,,BFB-430,Fire Blanket and Bag,https://teslafiresystems.com/product/fire-blanket-and-bag/
 gla_20241,1010,10,in_stock,buy,same_day,10.00 CAD,,(no SKU),Fire Door Keep Closed Sign | Fire Rated Door Safety Sign,https://teslafiresystems.com/product/fire-door-keep-closed-sign-fire-rated-door-safety-sign/
 gla_439,1010,10,in_stock,buy,same_day,50.00 CAD,,TFLB-298A-439,"Fire Equipment Log Book for Fire Alarm Systems, Emergency Lighting, Fire Extinguishers & Emergency Generators",https://teslafiresystems.com/product/fire-protection-equipment-log-book-298a/
@@ -251,10 +251,13 @@ gla_1031,1010,10,in_stock,buy,same_day,51.00 CAD,49.00 CAD,T-ERHC75,Vinyl Cover 
 gla_422,1010,10,in_stock,buy,same_day,10.00 CAD,,NL109,Vinyl Fire Extinguisher Sign – Peel & Stick (4″ x 12″),https://teslafiresystems.com/product/fire-extinguisher-sign-plastic/
 gla_443,1010,10,in_stock,buy,same_day,109.76 CAD,,FBR2-443,Wool Fire Blanket,https://teslafiresystems.com/product/wool-fire-blanket/
 gla_24633,1010,10,in_stock,buy,next_day,150.00 CAD,,SMCO110LED-AC,BRK SMCO110LED-AC | Hardwired Smoke & Carbon Monoxide Alarm with LED Strobe | 10-Year Battery Backup (Replaces 7030BSL),https://teslafiresystems.com/product/brk-smco110led-ac-hardwired-smoke-carbon-monoxide-alarm-with-led-strobe-10-year-battery-backup/
-gla_24948,1010,10,in_stock,buy,next_day,55.00 CAD,,FA-12V12AH,Fire Alarm Control Panel Battery – 12V12AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v12ah/
-gla_24947,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V7AH,Emergency Light Battery 12V7AH,https://teslafiresystems.com/product/emergency-light-battery-12v7ah/
-gla_24946,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V5AH,Emergency Light Battery 12V5AH,https://teslafiresystems.com/product/emergency-light-battery-12v5ah/
+gla_24948,1010,10,in_stock,buy,next_day,55.00 CAD,,FA-12V12AH,Maple Armor Fire Alarm Control Panel Battery – 12V12AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-12v12ah/
+gla_24947,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V7AH,Maple Armor Emergency Light Battery 12V7AH,https://teslafiresystems.com/product/emergency-light-battery-12v7ah/
+gla_24946,1010,10,in_stock,buy,next_day,45.00 CAD,,EL-12V5AH,Maple Armor Emergency Light Battery 12V5AH,https://teslafiresystems.com/product/emergency-light-battery-12v5ah/
 gla_25245,1010,10,in_stock,buy,next_day,231.29 CAD,,STI-9645,"STI-9645 | 21.5 x 13.5 x 5.9 in | Emergency Light Damage Stopper Large Wire Cage, White Steel",https://teslafiresystems.com/product/sti-9645-emergency-light-damage-stopper-large-cage/
 gla_25244,1010,10,in_stock,buy,next_day,145.32 CAD,,STI-9741,"STI-9741 | 14.8 x 16 x 5.35 in | Exit Sign Damage Stopper Ceiling Mount Guard, White Steel",https://teslafiresystems.com/product/sti-9741-exit-sign-damage-stopper-ceiling-mount/
 gla_25243,1010,10,in_stock,buy,next_day,169.88 CAD,,STI-9740,"STI-9740 | 20.5 x 15.5 x 6 in | Exit Sign Damage Stopper Large Vandal Guard, White Steel",https://teslafiresystems.com/product/sti-9740-exit-sign-damage-stopper-large-guard/
 gla_25242,1010,10,in_stock,buy,next_day,130.98 CAD,,STI-9640,"STI-9640 | 13.75 x 10.5 x 2.75 in | Exit Sign Damage Stopper Vandal Guard, White Steel",https://teslafiresystems.com/product/sti-9640-exit-sign-damage-stopper-guard/
+gla_25441,1010,10,in_stock,buy,next_day,29.00 CAD,,FA-6V7AH,RS Power Fire Alarm Control Panel Battery – 6V7AH,https://teslafiresystems.com/product/fire-alarm-control-panel-battery-6v7ah/
+gla_25439,1010,10,in_stock,buy,next_day,25.00 CAD,,FA-6V5AH,Maple Armor Fire Alarm Control Panel Battery – 6V5AH,https://teslafiresystems.com/product/maple-armor-fire-alarm-control-panel-battery-6v5ah/
+gla_25437,1010,10,in_stock,buy,next_day,33.00 CAD,,FA-6V12AH,Maple Armor Fire Alarm Control Panel Battery – 6V12AH,https://teslafiresystems.com/product/maple-armor-fire-alarm-control-panel-battery-6v12ah/
